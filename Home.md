@@ -11,7 +11,7 @@ I am learning NLP related materials and adding new datasets for document cluster
 - Dirichlet Distribution and Dirichlet Process
 
 ## Experiments
-### Dataset
+### Datasets
 
 ### Baselines
 
