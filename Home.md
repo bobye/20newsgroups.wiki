@@ -10,7 +10,8 @@ I am learning NLP related materials and adding new datasets for document cluster
 - Tf-idf
 - Dirichlet Distribution and Dirichlet Process
 
-## Get it DONE
+## Experiments
+### Dataset
 
 ### Baselines
 
