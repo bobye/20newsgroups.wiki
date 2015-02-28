@@ -13,9 +13,7 @@ I am learning NLP related materials and adding new datasets for document cluster
 ## Experiments
 ### Datasets
 
-### Baselines
-
-Linear classifications based on Tf-Idf
+### Linear classifications based on Tf-Idf
 
 | Methods | Accuracy | Macro Recall | Macro Precision | Comments |
 |---------|----------|--------------|-----------------|----------|
@@ -24,7 +22,7 @@ Linear classifications based on Tf-Idf
 | BoW-3   | 0.81039 | 0.80196 | 0.80759 | SWR - no-showns in Wikipedia (Glove)
 
 
-Clustering results based on BoW3
+### Clustering results based on BoW3
 
 | Method | AMI | ARI | Comments |
 |--------|-----|-----|----------|
