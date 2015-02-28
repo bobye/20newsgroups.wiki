@@ -28,10 +28,10 @@ Clustering based on BoW3
 |--------|-----|-----|----------|
 | LDA    | 
 | LDA+Naive | 0.324 | 0.173 | default gensim, 50 loops, 20 topics |
-| Glove  | 0.23455 | 0.13139 | 7 clusters |
-| Glove  | 0.28187 | 0.15835 | 10 clusters |
-| Glove  | 0.31481 | 0.16891 | 15 clusters |
-| Glove  | 0.32899 | 0.17198 | 20 clusters |
-| Glove  | 0.33318 | 0.16791 | 30 clusters |
-| Glove  | 0.31326 | 0.14451 | 40 clusters |
+| Glove  | 0.23455 | 0.13139 | 300 dim, 7 clusters |
+| Glove  | 0.28187 | 0.15835 | 300 dim, 10 clusters |
+| Glove  | 0.31481 | 0.16891 | 300 dim, 15 clusters |
+| Glove  | 0.32899 | 0.17198 | 300 dim, 20 clusters |
+| Glove  | 0.33318 | 0.16791 | 300 dim, 30 clusters |
+| Glove  | 0.31326 | 0.14451 | 300 dim, 40 clusters |
 | D2 | 0.417523 | 0.259567 | 64 hyperwords/doc + 20 clusters |
