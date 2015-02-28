@@ -34,4 +34,4 @@ Clustering based on BoW3
 | Glove  | 0.32899 | 0.17198 | 300 dim, 20 clusters |
 | Glove  | 0.33318 | 0.16791 | 300 dim, 30 clusters |
 | Glove  | 0.31326 | 0.14451 | 300 dim, 40 clusters |
-| D2 | 0.417523 | 0.259567 | 64 hyperwords/doc + 20 clusters |
+| D2 | 0.417523 | 0.259567 | Glove-300, 64 hyperwords/doc + 20 clusters |
