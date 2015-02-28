@@ -22,7 +22,7 @@ I am learning NLP related materials and adding new datasets for document cluster
 | BoW3 | 0.81039 | 0.80196 | 0.80759 | SWR + no shown in Wikipedia removed (glove)
 
 
-Clustering based on BoW3
+Clustering results based on BoW3
 
 | Method | AMI | ARI | Comments |
 |--------|-----|-----|----------|
