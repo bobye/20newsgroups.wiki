@@ -15,6 +15,7 @@ I am learning NLP related materials and adding new datasets for document cluster
 
 ### Baselines
 
+Linear classifications based on Tf-Idf
 | Methods | Accuracy | Macro Recall | Macro Precision | Comments |
 |---------|----------|--------------|-----------------|----------|
 | BoW-1   | 0.82345 | 0.81543 | 0.82132 | stop words removed (SWR)
