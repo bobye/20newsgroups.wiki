@@ -34,3 +34,4 @@ Clustering based on BoW3
 | Glove  | 0.32899 | 0.17198 | 20 clusters |
 | Glove  | 0.33318 | 0.16791 | 30 clusters |
 | Glove  | 0.31326 | 0.14451 | 40 clusters |
+| D2 | 0.417523 | 0.259567 | 20 clusters |
