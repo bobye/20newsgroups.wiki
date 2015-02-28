@@ -26,4 +26,4 @@ Clustering based on BoW3
 
 | Method | AMI | ARI | Comments |
 |--------|-----|-----|----------|
-| LDA 20 | 0.324 | 0.173 | default gensim, 50 loops |
+| LDA-20 | 0.324 | 0.173 | default gensim, 50 loops |
