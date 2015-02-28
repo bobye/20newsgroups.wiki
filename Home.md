@@ -18,8 +18,8 @@ I am learning NLP related materials and adding new datasets for document cluster
 | Methods | Accuracy | Macro Recall | Macro Precision | Comments |
 |---------|----------|--------------|-----------------|----------|
 | BoW1 | 0.82345 | 0.81543 | 0.82132 | stop words removed (SWR)
-| BoW2 | 0.79734 | 0.78829 | 0.79439 | SWR - no-showns in GoogleNews removed (Word2Vec)
-| BoW3 | 0.81039 | 0.80196 | 0.80759 | SWR - no-showns in Wikipedia removed (Glove)
+| BoW2 | 0.79734 | 0.78829 | 0.79439 | SWR - no-showns in GoogleNews (Word2Vec)
+| BoW3 | 0.81039 | 0.80196 | 0.80759 | SWR - no-showns in Wikipedia (Glove)
 
 
 Clustering results based on BoW3
