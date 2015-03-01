@@ -39,4 +39,4 @@ I am learning NLP related materials and adding new datasets for document cluster
 | Glove  | 0.31326 | 0.14451 | 300 dim, 40 clusters |
 | AD2-Clustering | 0.417523 | 0.259567 | Glove-300, 64 hyperwords/doc, 20 clusters (7/20 with documents < 100) | 20800 sec (44 iterations, 16 cores, ~10GB)
 | AD2-Clustering | 0.461009 | 0.281280 | Glove-300, 64 hyperwords/doc, 30 clusters (6/30 with documents < 100) | 27172 sec (45 iterations, 16 cores, ~10GB)
-| AD2-Clustering | | | Glove-300, 64 hyperwords/doc, 40 clusters (6/30 with documents < 100)
+| AD2-Clustering | | | Glove-300, 64 hyperwords/doc, 40 clusters
