@@ -15,7 +15,7 @@ I am learning NLP related materials and adding new datasets for document cluster
 
 ### Linear classifications based on Tf-Idf
 
-| Dataset | Accuracy | Macro Recall | Macro Precision | Comments | Vocal size | Tokens     |
+| Version | Accuracy | Macro Recall | Macro Precision | Comments | Vocal size | Tokens     |
 |---------|----------|--------------|-----------------|----------|------------|------------|
 | BoW-1   | 0.82345 | 0.81543 | 0.82132 | stop words removed | 60883 | 1,660,046
 | BoW-2   | 0.79734 | 0.78829 | 0.79439 | BoW-1 join GoogleNews (Word2Vec) | 37082 | 1,535,208
