@@ -19,7 +19,7 @@ I am learning NLP related materials and adding new datasets for document cluster
 |---------|----------|--------------|-----------------|----------|------------|------------|
 | BoW-1   | 0.82345 | 0.81543 | 0.82132 | stop words removed | 60883 | 1,660,046
 | BoW-2   | 0.79734 | 0.78829 | 0.79439 | BoW-1 join GoogleNews (Word2Vec) | 37082 | 1,535,208
-| BoW-3   | 0.81039 | 0.80196 | 0.80759 | BoW-1 join Gigaword-5 (Glove) | 45917 | 1,599,839
+| BoW-3   | 0.81039 | 0.80196 | 0.80759 | BoW-1 join English Gigaword-5 (Glove) | 45917 | 1,599,839
 
 
 ### Clustering results based on BoW-3
