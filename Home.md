@@ -29,7 +29,7 @@ I am learning NLP related materials and adding new datasets for document cluster
 | LDA    |     |     | 120 topics
 | LDA    |     |     | 300 topics 
 | LDA+Naive | 0.324 | 0.173 | default gensim, 50 loops, 20 topics | 
-| LDA+Naive | | | alpha=0.1, beta=0.01, 50 loops, 20 topics |
+| LDA+Naive | 0.32873 | 0.18686| alpha=0.1, beta=0.01, 50 loops, 20 topics |
 | Glove  | 0.23455 | 0.13139 | 300 dim, 7 clusters |
 | Glove  | 0.28187 | 0.15835 | 300 dim, 10 clusters |
 | Glove  | 0.31481 | 0.16891 | 300 dim, 15 clusters |
