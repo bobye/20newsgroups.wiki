@@ -35,5 +35,5 @@ I am learning NLP related materials and adding new datasets for document cluster
 | Glove  | 0.32899 | 0.17198 | 300 dim, 20 clusters |
 | Glove  | 0.33318 | 0.16791 | 300 dim, 30 clusters |
 | Glove  | 0.31326 | 0.14451 | 300 dim, 40 clusters |
-| AD2 | 0.417523 | 0.259567 | Glove-300, 64 hyperwords/doc, 20 clusters (7/20 with documents < 100) | 20800 sec (44 iterations, 16 cores, ~10GB)
-| AD2 | | | Glove-300, 64 hyperwords/doc, 30 clusters (6/30 with documents < 100) |
+| AD2-Clustering | 0.417523 | 0.259567 | Glove-300, 64 hyperwords/doc, 20 clusters (7/20 with documents < 100) | 20800 sec (44 iterations, 16 cores, ~10GB)
+| AD2-Clustering | | | Glove-300, 64 hyperwords/doc, 30 clusters (6/30 with documents < 100) |
