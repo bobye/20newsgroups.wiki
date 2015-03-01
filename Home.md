@@ -27,7 +27,7 @@ I am learning NLP related materials and adding new datasets for document cluster
 | Method | AMI | ARI | Comments | Timing (s) |
 |--------|-----|-----|----------|--------|
 | LDA    |     |     | 120 topics
-| LDA+Naive | 0.324 | 0.173 | default gensim, 50 loops, 20 topics |
+| LDA+Naive | 0.324 | 0.173 | default gensim, 50 loops, 20 topics | 
 | LDA+Naive | 0.324 | 0.173 | alpha=0.1, beta=0.01, 50 loops, 20 topics |
 | Glove  | 0.23455 | 0.13139 | 300 dim, 7 clusters |
 | Glove  | 0.28187 | 0.15835 | 300 dim, 10 clusters |
