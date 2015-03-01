@@ -22,7 +22,7 @@ I am learning NLP related materials and adding new datasets for document cluster
 | BoW-3   | 0.81039 | 0.80196 | 0.80759 | BoW-1 join English Gigaword-5 (Glove) | 45917 | 1,599,839
 
 
-### Clustering results on BoW-3 (20newsgroup with vocabulary joining Gigaword-5)
+### Clustering results on BoW-3 (20newsgroup with vocabulary joining English Gigaword-5)
 
 | Method | AMI | ARI | Comments | Timing |
 |--------|-----|-----|----------|--------|
