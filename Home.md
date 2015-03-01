@@ -15,12 +15,11 @@ I am learning NLP related materials and adding new datasets for document cluster
 
 ### Linear classifications based on Tf-Idf
 
-| Methods | Accuracy | Macro Recall | Macro Precision | Comments | Statistics |
+| Methods | Accuracy | Macro Recall | Macro Precision | Comments | Vocal size | Tokens     |
 |---------|----------|--------------|-----------------|----------|------------|
-| BoW-1   | 0.82345 | 0.81543 | 0.82132 | stop words removed (SWR)
-| BoW-2   | 0.79734 | 0.78829 | 0.79439 | SWR - no-showns in GoogleNews (Word2Vec)
-| BoW-3   | 0.81039 | 0.80196 | 0.80759 | SWR - no-showns in Wikipedia (Glove)
-
+| BoW-1   | 0.82345 | 0.81543 | 0.82132 | stop words removed (SWR) | | 1,660,046
+| BoW-2   | 0.79734 | 0.78829 | 0.79439 | SWR - no-showns in GoogleNews (Word2Vec) | | 1,535,208
+| BoW-3   | 0.81039 | 0.80196 | 0.80759 | SWR - no-showns in Wikipedia (Glove) | | 1,599,839
 
 ### Clustering results based on BoW-3
 
