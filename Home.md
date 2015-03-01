@@ -32,7 +32,6 @@ I am learning NLP related materials and adding new datasets for document cluster
 | LDA+Naive | 0.32873 | 0.18686| alpha=0.1, beta=0.01, 50 passes, 20 topics |
 | CTM | | | 60 topics, 20 clusters |
 | CTM | | | 120 topics, 20 clusters |
-| Glove+Kmeans  | 0.23455 | 0.13139 | 300 dim, 7 clusters |
 | Glove+Kmeans  | 0.28187 | 0.15835 | 300 dim, 10 clusters |
 | Glove+Kmeans  | 0.31481 | 0.16891 | 300 dim, 15 clusters |
 | Glove+Kmeans  | 0.32899 | 0.17198 | 300 dim, 20 clusters |
