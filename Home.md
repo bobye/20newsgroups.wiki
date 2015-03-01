@@ -26,10 +26,10 @@ I am learning NLP related materials and adding new datasets for document cluster
 
 | Method | AMI | ARI | Comments | Timing |
 |--------|-----|-----|----------|--------|
-| LDA+Kmeans    | 0.32584    | 0.16025    | 60 topics
+| LDA+Kmeans    | 0.32584    | 0.16025    | 60 topics, 100 passes
 | LDA+Kmeans   |     |     | 120 topics 
-| LDA+Naive | 0.32367 | 0.17317 | default gensim, 50 loops, 20 topics | 
-| LDA+Naive | 0.32873 | 0.18686| alpha=0.1, beta=0.01, 50 loops, 20 topics |
+| LDA+Naive | 0.32367 | 0.17317 | default gensim, 50 passes, 20 topics | 
+| LDA+Naive | 0.32873 | 0.18686| alpha=0.1, beta=0.01, 50 passes, 20 topics |
 | CTM
 | Glove+Kmeans  | 0.23455 | 0.13139 | 300 dim, 7 clusters |
 | Glove+Kmeans  | 0.28187 | 0.15835 | 300 dim, 10 clusters |
