@@ -13,7 +13,7 @@ I am learning NLP related materials and adding new datasets for document cluster
 ## Experiments
 ### Datasets
 
-### Linear classifications based on Tf-Idf
+### Linear classifications
 
 | Version | Test Accuracy | Test Macro Recall | Test Macro Precision | Comments | Dimension | Tokens     |
 |---------|----------|--------------|-----------------|----------|------------|------------|
