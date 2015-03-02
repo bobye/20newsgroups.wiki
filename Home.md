@@ -15,14 +15,14 @@ I am learning NLP related materials and adding new datasets for document cluster
 
 ### Linear classifications based on Tf-Idf
 
-| Version | Test Accuracy | Test Macro Recall | Test Macro Precision | Comments | Vocabulary size | Tokens     |
+| Version | Test Accuracy | Test Macro Recall | Test Macro Precision | Comments | Dimension | Tokens     |
 |---------|----------|--------------|-----------------|----------|------------|------------|
-| BoW-1   | 0.82345 | 0.81543 | 0.82132 | stop words removed | 60883/61188 | 2,424,543
+| BoW-1   | 0.82345 | 0.81543 | 0.82132 | stop words removed | 60883 | 2,424,543
 | BoW-2   | 0.79734 | 0.78829 | 0.79439 | BoW-1 join GoogleNews (Word2Vec) | 37082 | 2,232,813
 | BoW-3   | 0.81039 | 0.80196 | 0.80759 | BoW-1 join English Gigaword-5 (Glove) | 45917 | 2,336,962
 | BoW-4   | 0.81492 | 0.80670 | 0.81264 | BoW-1 join Skip-Gram | 48001 | 2,353,783
-| Glove    | 0.70726 | 0.69494 | 0.69621 | BoW-3 
-| Skip-Gram| 0.73205 | 0.71809 | 0.72171 | BoW-4 
+| Glove    | 0.70726 | 0.69494 | 0.69621 | BoW-3 | 300 |
+| Skip-Gram| 0.73205 | 0.71809 | 0.72171 | BoW-4 | 400 |
 
 
 ### Clustering results on BoW-3 (20newsgroup with vocabulary joining English Gigaword-5)
