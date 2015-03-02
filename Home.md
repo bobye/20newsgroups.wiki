@@ -42,3 +42,12 @@ I am learning NLP related materials and adding new datasets for document cluster
 | Glove+AD2 | 0.417523 | 0.259567 | m=64, 20 clusters (7/20 with documents < 13) | 20800 sec (44 iterations, 16 cores, ~10GB)
 | Glove+AD2 | 0.461009 | 0.281280 | m=64, 30 clusters (5/30 with documents < 20) | 27172 sec (45 iterations, 16 cores, ~10GB)
 | Glove+AD2 | 0.446356 | 0.283784 | m=64, 40 clusters (13/40 with documents < 17) | 37272 sec (61 iterations, 16 cores, ~10GB)
+
+### Clustering results on BoW-4 (20newsgroup with vocabulary joining Wikipedia)
+| Method | AMI | ARI | Comments | Timing |
+|--------|-----|-----|----------|--------|
+| Skip-Gram | 0.30548 | 0.15756 | 300 dim, 10 clusters |
+| Skip-Gram | 0.36813 | 0.20385 | 300 dim, 15 clusters | 
+| Skip-Gram | 0.39828 | 0.21231 | 300 dim, 20 clusters |
+| Skip-Gram | 0.37887 | 0.20464 | 300 dim, 30 clusters |
+| Skip-Gram | 0.35380 | 0.18059 | 300 dim, 40 clusters |
