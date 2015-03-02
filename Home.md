@@ -21,6 +21,7 @@ I am learning NLP related materials and adding new datasets for document cluster
 | BoW-2   | 0.79734 | 0.78829 | 0.79439 | BoW-1 join GoogleNews (Word2Vec) | 37082 | 2,232,813
 | BoW-3   | 0.81039 | 0.80196 | 0.80759 | BoW-1 join English Gigaword-5 (Glove) | 45917 | 2,336,962
 | BoW-4   | 0.81492 | 0.80670 | 0.81264 | BoW-1 join Skip-Gram | 48001 | 2,353,783
+| Word2Vec | 
 | Glove    | 0.70726 | 0.69494 | 0.69621 | BoW-3 | 300 |
 | Skip-Gram| 0.73205 | 0.71809 | 0.72171 | BoW-4 | 400 |
 
