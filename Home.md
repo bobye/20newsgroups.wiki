@@ -48,8 +48,8 @@ I am learning NLP related materials and adding new datasets for document cluster
 ### Clustering results on BoW-4 (20newsgroup with vocabulary joining Wikipedia)
 | Method | AMI | ARI | Comments | Timing |
 |--------|-----|-----|----------|--------|
-| Skip-Gram | 0.30548 | 0.15756 | 300 dim, 10 clusters |
-| Skip-Gram | 0.36813 | 0.20385 | 300 dim, 15 clusters | 
-| Skip-Gram | 0.39828 | 0.21231 | 300 dim, 20 clusters |
-| Skip-Gram | 0.37887 | 0.20464 | 300 dim, 30 clusters |
-| Skip-Gram | 0.35380 | 0.18059 | 300 dim, 40 clusters |
+| Skip-Gram | 0.30548 | 0.15756 | 400 dim, 10 clusters |
+| Skip-Gram | 0.36813 | 0.20385 | 400 dim, 15 clusters | 
+| Skip-Gram | 0.39828 | 0.21231 | 400 dim, 20 clusters |
+| Skip-Gram | 0.37887 | 0.20464 | 400 dim, 30 clusters |
+| Skip-Gram | 0.35380 | 0.18059 | 400 dim, 40 clusters |
