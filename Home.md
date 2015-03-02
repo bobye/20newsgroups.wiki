@@ -21,6 +21,7 @@ I am learning NLP related materials and adding new datasets for document cluster
 | BoW-2   | 0.79734 | 0.78829 | 0.79439 | BoW-1 join GoogleNews (Word2Vec) | 37082 | 2,232,813
 | BoW-3   | 0.81039 | 0.80196 | 0.80759 | BoW-1 join English Gigaword-5 (Glove) | 45917 | 2,336,962
 | BoW-4   | 0.81492 | 0.80670 | 0.81264 | BoW-1 join Skip-Gram | 48001 | 2,353,783
+| Glove    | 0.70726 | 0.69494 | 0.69621 | BoW-3 
 | Skip-Gram| 0.73205 | 0.71809 | 0.72171 | BoW-4 
 
 
@@ -34,11 +35,11 @@ I am learning NLP related materials and adding new datasets for document cluster
 | LDA+Naive | 0.32873 | 0.18686| alpha=0.1, beta=0.01, 50 passes, 20 topics |
 | CTM | | | 60 topics, 20 clusters |
 | CTM | | | 120 topics, 20 clusters |
-| Glove | 0.28187 | 0.15835 | 300 dim, 10 clusters |
-| Glove | 0.31481 | 0.16891 | 300 dim, 15 clusters |
-| Glove | 0.32899 | 0.17198 | 300 dim, 20 clusters |
-| Glove | 0.33318 | 0.16791 | 300 dim, 30 clusters |
-| Glove | 0.31326 | 0.14451 | 300 dim, 40 clusters |
+| Glove | 0.29702 | 0.16992 | 300 dim, 10 clusters |
+| Glove | 0.33252 | 0.1888 | 300 dim, 15 clusters |
+| Glove | 0.35342 | 0.18514 | 300 dim, 20 clusters |
+| Glove | 0.35986 | 0.19807 | 300 dim, 30 clusters |
+| Glove | 0.3443 | 0.17641 | 300 dim, 40 clusters |
 | Glove+AD2 | 0.417523 | 0.259567 | m=64, 20 clusters (7/20 with documents < 13) | 20800 sec (44 iterations, 16 cores, ~10GB)
 | Glove+AD2 | 0.461009 | 0.281280 | m=64, 30 clusters (5/30 with documents < 20) | 27172 sec (45 iterations, 16 cores, ~10GB)
 | Glove+AD2 | 0.446356 | 0.283784 | m=64, 40 clusters (13/40 with documents < 17) | 37272 sec (61 iterations, 16 cores, ~10GB)
