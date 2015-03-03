@@ -39,9 +39,9 @@ I am learning NLP related materials and adding new datasets for document cluster
 | Glove | 0.35342 | 0.18514 | 300 dim, 20 clusters |
 | Glove | 0.35986 | 0.19807 | 300 dim, 30 clusters |
 | Glove | 0.3443 | 0.17641 | 300 dim, 40 clusters |
-| Glove+AD2 | 0.417523 | 0.259567 | m=64, 20 clusters (7/20 with documents < 13) | 20800 sec (44 iterations, 16 cores, ~9GB)
-| Glove+AD2 | 0.461009 | 0.281280 | m=64, 30 clusters (5/30 with documents < 20) | 27172 sec (45 iterations, 16 cores, ~9GB)
-| Glove+AD2 | 0.446356 | 0.283784 | m=64, 40 clusters (13/40 with documents < 17) | 37272 sec (61 iterations, 16 cores, ~9GB)
+| Glove+AD2 | 0.417523 | 0.259567 | m=64, 20 clusters (7/20 with documents < 13) | 20800 sec (44 iterations, 16 cores, ~4GB)
+| Glove+AD2 | 0.461009 | 0.281280 | m=64, 30 clusters (5/30 with documents < 20) | 27172 sec (45 iterations, 16 cores, ~4GB)
+| Glove+AD2 | 0.446356 | 0.283784 | m=64, 40 clusters (13/40 with documents < 17) | 37272 sec (61 iterations, 16 cores, ~4GB)
 
 ### Clustering results on BoW-4 (20newsgroup with vocabulary joining Wikipedia)
 | Method | AMI | ARI | Comments | Timing |
@@ -55,6 +55,6 @@ I am learning NLP related materials and adding new datasets for document cluster
 | SkipGram | 0.39828 | 0.21231 | 400 dim, 20 clusters |
 | SkipGram | 0.37887 | 0.20464 | 400 dim, 30 clusters |
 | SkipGram | 0.35380 | 0.18059 | 400 dim, 40 clusters |
-| SkipGram+AD2 | 0.446361 | 0.282027 | m=64, 20 clusters  | sec (iterations, 16 cores, ~10GB)
-| SkipGram+AD2 | 0.458130 | 0.285780 | m=64, 30 clusters  | sec (iterations, 16 cores, ~10GB)
-| SkipGram+AD2 | 0.450565 | 0.282917 | m=64, 40 clusters  | sec (iterations, 16 cores, ~10GB)
+| SkipGram+AD2 | 0.446361 | 0.282027 | m=64, 20 clusters  | sec (iterations, 16 cores, ~5GB)
+| SkipGram+AD2 | 0.458130 | 0.285780 | m=64, 30 clusters  | sec (iterations, 16 cores, ~5GB)
+| SkipGram+AD2 | 0.450565 | 0.282917 | m=64, 40 clusters  | sec (iterations, 16 cores, ~5GB)
