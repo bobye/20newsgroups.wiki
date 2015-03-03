@@ -34,8 +34,6 @@ I am learning NLP related materials and adding new datasets for document cluster
 | LDA | 0.26880    | 0.11236    | 120 topics, 100 passes, 20 clusters
 | LDA+Naive | 0.32367 | 0.17317 | default gensim, 50 passes, 20 topics | 
 | LDA+Naive | 0.32873 | 0.18686| alpha=0.1, beta=0.01, 50 passes, 20 topics |
-| CTM | | | 60 topics, 20 clusters |
-| CTM | | | 120 topics, 20 clusters |
 | Glove | 0.29702 | 0.16992 | 300 dim, 10 clusters |
 | Glove | 0.33252 | 0.1888 | 300 dim, 15 clusters |
 | Glove | 0.35342 | 0.18514 | 300 dim, 20 clusters |
@@ -48,6 +46,10 @@ I am learning NLP related materials and adding new datasets for document cluster
 ### Clustering results on BoW-4 (20newsgroup with vocabulary joining Wikipedia)
 | Method | AMI | ARI | Comments | Timing |
 |--------|-----|-----|----------|--------|
+| LDA |    |    | 60 topics, 100 passes, 20 clusters
+| LDA |    |    | 120 topics, 100 passes, 20 clusters
+| LDA+Naive | | | default gensim, 50 passes, 20 topics | 
+| LDA+Naive | | | alpha=0.1, beta=0.01, 50 passes, 20 topics |
 | Skip-Gram | 0.30548 | 0.15756 | 400 dim, 10 clusters |
 | Skip-Gram | 0.36813 | 0.20385 | 400 dim, 15 clusters | 
 | Skip-Gram | 0.39828 | 0.21231 | 400 dim, 20 clusters |
