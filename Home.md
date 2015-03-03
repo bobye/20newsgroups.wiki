@@ -56,5 +56,5 @@ I am learning NLP related materials and adding new datasets for document cluster
 | Skip-Gram | 0.37887 | 0.20464 | 400 dim, 30 clusters |
 | Skip-Gram | 0.35380 | 0.18059 | 400 dim, 40 clusters |
 | Glove+AD2 | | | m=64, 20 clusters  | sec (iterations, 16 cores, ~10GB)
-| Glove+AD2 | 0.458776 | 0.232828 | m=64, 30 clusters  | sec (iterations, 16 cores, ~10GB)
+| Glove+AD2 | | | m=64, 30 clusters  | sec (iterations, 16 cores, ~10GB)
 | Glove+AD2 | | | m=64, 40 clusters  | sec (iterations, 16 cores, ~10GB)
