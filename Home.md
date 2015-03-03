@@ -23,7 +23,7 @@ I am learning NLP related materials and adding new datasets for document cluster
 | BoW-4   | 0.81492 | 0.80670 | 0.81264 | BoW-1 join Skip-Gram | 48001 | 2,353,783
 | Word2Vec | 0.70100 | 0.68687 | 0.68839 | BoW-2 | 300 |
 | Glove    | 0.70726 | 0.69494 | 0.69621 | BoW-3 | 300 |
-| Skip-Gram| 0.73205 | 0.71809 | 0.72171 | BoW-4 | 400 |
+| SkipGram| 0.73205 | 0.71809 | 0.72171 | BoW-4 | 400 |
 
 
 ### Clustering results on BoW-3 (20newsgroup with vocabulary joining English Gigaword-5)
@@ -50,11 +50,11 @@ I am learning NLP related materials and adding new datasets for document cluster
 | LDA |    |    | 120 topics, 100 passes, 20 clusters
 | LDA+Naive | | | default gensim, 50 passes, 20 topics | 
 | LDA+Naive | | | alpha=0.1, beta=0.01, 50 passes, 20 topics |
-| Skip-Gram | 0.30548 | 0.15756 | 400 dim, 10 clusters |
-| Skip-Gram | 0.36813 | 0.20385 | 400 dim, 15 clusters | 
-| Skip-Gram | 0.39828 | 0.21231 | 400 dim, 20 clusters |
-| Skip-Gram | 0.37887 | 0.20464 | 400 dim, 30 clusters |
-| Skip-Gram | 0.35380 | 0.18059 | 400 dim, 40 clusters |
-| Skip-Gram+AD2 | | | m=64, 20 clusters  | sec (iterations, 16 cores, ~10GB)
-| Skip-Gram+AD2 | | | m=64, 30 clusters  | sec (iterations, 16 cores, ~10GB)
-| Skip-Gram+AD2 | | | m=64, 40 clusters  | sec (iterations, 16 cores, ~10GB)
+| SkipGram | 0.30548 | 0.15756 | 400 dim, 10 clusters |
+| SkipGram | 0.36813 | 0.20385 | 400 dim, 15 clusters | 
+| SkipGram | 0.39828 | 0.21231 | 400 dim, 20 clusters |
+| SkipGram | 0.37887 | 0.20464 | 400 dim, 30 clusters |
+| SkipGram | 0.35380 | 0.18059 | 400 dim, 40 clusters |
+| SkipGram+AD2 | | | m=64, 20 clusters  | sec (iterations, 16 cores, ~10GB)
+| SkipGram+AD2 | | | m=64, 30 clusters  | sec (iterations, 16 cores, ~10GB)
+| SkipGram+AD2 | | | m=64, 40 clusters  | sec (iterations, 16 cores, ~10GB)
