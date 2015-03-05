@@ -48,8 +48,6 @@ I am learning NLP related materials and adding new datasets for document cluster
 |--------|-----|-----|----------|--------|
 | BoW | 0.42479 | 0.13619 | 20 clusters
 | LDA |    |    | 60 topics, 100 passes, 20 clusters
-| LDA |    |    | 120 topics, 100 passes, 20 clusters
-| LDA+Naive | | | default gensim, 50 passes, 20 topics | 
 | LDA+Naive | | | alpha=0.1, beta=0.01, 50 passes, 20 topics |
 | SkipGram | 0.30548 | 0.15756 | 400 dim, 10 clusters |
 | SkipGram | 0.36813 | 0.20385 | 400 dim, 15 clusters | 
