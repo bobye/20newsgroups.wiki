@@ -30,7 +30,7 @@ I am learning NLP related materials and adding new datasets for document cluster
 
 | Method | AMI | ARI | Comments | Timing |
 |--------|-----|-----|----------|--------|
-| BoW | 0.44745(0.01567) |  0.15078(0.02254) | 40 clusters
+| Tf-Idf | 0.44745(0.01567) |  0.15078(0.02254) | 40 clusters
 | LDA | 0.32584    | 0.16025    | 60 topics, 100 passes, 20 clusters
 | LDA+Naive | 0.32367 | 0.17317 | default gensim, 50 passes, 20 topics | 
 | LDA+Naive | 0.32873 | 0.18686| alpha=0.1, beta=0.01, 50 passes, 20 topics |
@@ -46,7 +46,7 @@ I am learning NLP related materials and adding new datasets for document cluster
 ### Clustering results on BoW-4 (20newsgroup with vocabulary joining Wikipedia)
 | Method | AMI | ARI | Comments | Timing |
 |--------|-----|-----|----------|--------|
-| BoW | 0.43164(0.01795) | 0.14591(0.02389) | 20 clusters
+| Tf-Idf | 0.43164(0.01795) | 0.14591(0.02389) | 20 clusters
 | LDA |    |    | 60 topics, 100 passes, 20 clusters
 | LDA+Naive | | | default gensim, 50 passes, 20 topics | 
 | LDA+Naive | | | alpha=0.1, beta=0.01, 50 passes, 20 topics |
