@@ -30,7 +30,7 @@ I am learning NLP related materials and adding new datasets for document cluster
 
 | Method | AMI | ARI | Comments | Timing |
 |--------|-----|-----|----------|--------|
-| BoW |
+| BoW | 0.42470 |  0.15348 | 
 | LDA | 0.32584    | 0.16025    | 60 topics, 100 passes, 20 clusters
 | LDA | 0.26880    | 0.11236    | 120 topics, 100 passes, 20 clusters
 | LDA+Naive | 0.32367 | 0.17317 | default gensim, 50 passes, 20 topics | 
