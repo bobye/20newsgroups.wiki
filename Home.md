@@ -58,5 +58,5 @@ I am learning NLP related materials and adding new datasets for document cluster
 | SkipGram | 0.37887 | 0.20464 | 400 dim, 30 clusters |
 | SkipGram | 0.35380 | 0.18059 | 400 dim, 40 clusters |
 | SkipGram+AD2 | 0.475436 | 0.288545 | m=100, 20 clusters (1/20 with documents < 5) | 35835 sec (28 iterations, 16 cores, ~5GB)
-| SkipGram+AD2 | | | m=100, 30 clusters (4/30 with documents < 9)  | sec (iterations, 16 cores, ~5GB)
+| SkipGram+AD2 | | | m=100, 30 clusters (4/30 with documents < 10)  | sec (iterations, 16 cores, ~5GB)
 | SkipGram+AD2 | | | m=100, 40 clusters  | sec (iterations, 16 cores, ~5GB)
