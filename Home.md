@@ -49,7 +49,7 @@ I am learning NLP related materials and adding new datasets for document cluster
 | Tf-Idf | 0.43164(0.01795) | 0.14591(0.02389) | 20 clusters
 | LDA |    |    | 60 topics, 100 passes, 20 clusters
 | LDA+Naive | | | default gensim, 50 passes, 20 topics | 
-| LDA+Naive | | | alpha=0.1, beta=0.01, 50 passes, 20 topics |
+| LDA+Naive | 0.34544 | 0.18320 | alpha=0.1, beta=0.01, 50 passes, 20 topics |
 | SkipGram | 0.30548 | 0.15756 | 400 dim, 10 clusters |
 | SkipGram | 0.36813 | 0.20385 | 400 dim, 15 clusters | 
 | SkipGram | 0.39828 | 0.21231 | 400 dim, 20 clusters |
