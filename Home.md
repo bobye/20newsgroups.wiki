@@ -32,7 +32,6 @@ I am learning NLP related materials and adding new datasets for document cluster
 |--------|-----|-----|----------|--------|
 | Tf-Idf | 0.44745(0.01567) |  0.15078(0.02254) | 40 clusters
 | LDA | 0.32584    | 0.16025    | 60 topics, 100 passes, 20 clusters
-| LDA+Naive | 0.32367 | 0.17317 | default gensim, 50 passes, 20 topics | 
 | LDA+Naive | 0.32873 | 0.18686| alpha=0.1, beta=0.01, 50 passes, 20 topics |
 | Glove | 0.29702 | 0.16992 | 300 dim, 10 clusters |
 | Glove | 0.33252 | 0.1888 | 300 dim, 15 clusters |
@@ -48,7 +47,6 @@ I am learning NLP related materials and adding new datasets for document cluster
 |--------|-----|-----|----------|--------|
 | Tf-Idf | 0.43164(0.01795) | 0.14591(0.02389) | 20 clusters
 | LDA |    |    | 60 topics, 100 passes, 20 clusters
-| LDA+Naive | 0.30835 | 0.13827 | default gensim, 50 passes, 20 topics | 
 | LDA+Naive | 0.34544 | 0.18320 | alpha=0.1, beta=0.01, 50 passes, 20 topics |
 | SkipGram | 0.30548 | 0.15756 | 400 dim, 10 clusters |
 | SkipGram | 0.36813 | 0.20385 | 400 dim, 15 clusters | 
