@@ -47,7 +47,7 @@ I am learning NLP related materials and adding new datasets for document cluster
 ### Clustering results on BoW-4 (20newsgroup with vocabulary joining Wikipedia)
 | Method | AMI | ARI | Comments | Timing |
 |--------|-----|-----|----------|--------|
-| BoW | 0.42479 | 0.13619 | 
+| BoW | 0.42479 | 0.13619 | 20 clusters
 | LDA |    |    | 60 topics, 100 passes, 20 clusters
 | LDA |    |    | 120 topics, 100 passes, 20 clusters
 | LDA+Naive | | | default gensim, 50 passes, 20 topics | 
