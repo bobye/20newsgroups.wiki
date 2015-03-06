@@ -46,7 +46,7 @@ I am learning NLP related materials and adding new datasets for document cluster
 | Method | AMI | ARI | Comments | Timing |
 |--------|-----|-----|----------|--------|
 | Tf-Idf | 0.43164(0.01795) | 0.14591(0.02389) | 20 clusters
-| LDA |  0.31187  |  0.13957  | 60 topics, 100 passes, 20 clusters
+| LDA |  0.31397  |  0.15268  | 60 topics, 100 passes, 20 clusters
 | LDA+Naive | 0.34544 | 0.18320 | alpha=0.1, beta=0.01, 50 passes, 20 topics |
 | SkipGram | 0.30548 | 0.15756 | 400 dim, 10 clusters |
 | SkipGram | 0.36813 | 0.20385 | 400 dim, 15 clusters | 
@@ -55,4 +55,4 @@ I am learning NLP related materials and adding new datasets for document cluster
 | SkipGram | 0.35380 | 0.18059 | 400 dim, 40 clusters |
 | SkipGram+AD2 | 0.475436 | 0.288545 | m=100, 20 clusters (1/20 with documents < 5) | 35835 sec (28 iterations, 16 cores, ~5GB)
 | SkipGram+AD2 | 0.477141 | 0.274106 | m=100, 30 clusters (4/30 with documents < 10)  | 40842 sec (29 iterations, 16 cores, ~5GB)
-| SkipGram+AD2 | | | m=100, 40 clusters  | sec (iterations, 16 cores, ~5GB)
+| SkipGram+AD2 | 0.455353 | 0.278229 | m=100, 40 clusters  | sec (iterations, 16 cores, ~5GB)
