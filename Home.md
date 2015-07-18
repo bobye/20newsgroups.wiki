@@ -46,9 +46,9 @@ I am learning NLP related materials and adding new datasets for document cluster
 
 | Method | AMI | ARI | Comments | Timing |
 |--------|-----|-----|----------|--------|
-| Glove+AD2 | | | m=64, 20 clusters (7/20 with documents < 13) | 20800 sec (44 iterations, 16 cores)
-| Glove+AD2 | | | m=64, 30 clusters (5/30 with documents < 20) | 27172 sec (45 iterations, 16 cores)
-| Glove+AD2 | | | m=64, 40 clusters (13/40 with documents < 17) | 37272 sec (61 iterations, 16 cores)
+| Glove+AD2 | 0.43485 | 0.25930 | m=64, 20 clusters (1/20 with documents < 10) | 26723 sec (86 iterations, 16 cores, ~14GB)
+| Glove+AD2 | 0.44618 | 0.27651 | m=64, 30 clusters (11/30 with documents < 20) | 13702 sec (39 iterations, 16 cores, ~14GB)
+| Glove+AD2 | 0.48113 | 0.29007 | m=64, 40 clusters (16/40 with documents < 10) | 15513 sec (36 iterations, 16 cores, ~14GB)
 
 ### Clustering results on BoW-4 (20newsgroup with vocabulary joining Wikipedia)
 | Method | AMI | ARI | Comments | Timing |
